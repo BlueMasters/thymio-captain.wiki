@@ -14,19 +14,23 @@ The body of the request is the JSON encoded program.
 
 Parameter: `robot: IpAddress`
 
+This command requires a valid "admin" cookie in the headers's request.
+
 ### `get /dissociate/<ID>`
+
+This command requires a valid "admin" cookie in the headers's request.
 
 ### `get /run/<ID>`
 
-Send the `run`command to the associated robot.
+Send the `run`command to the associated robot. Returns an error if the robot is not associated.
 
 ### `get /stop/<ID>`
 
-Send the `stop`command to the associated robot.
+Send the `stop`command to the associated robot. Returns an error if the robot is not associated.
 
 ### `get /upload/<ID>`
 
-Upload the code to the associated robot.
+Upload the code to the associated robot. Returns an error if the robot is not associated.
 
 ## Alias
 
