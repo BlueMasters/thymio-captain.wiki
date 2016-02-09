@@ -12,7 +12,7 @@ The body of the request is the JSON encoded program.
 
 ### `get /associate/<ID>`
 
-Parameter: `robot: RobotID``
+Parameter: `robot: IpAddress``
 
 ### `get /dissociate/<ID>`
 
