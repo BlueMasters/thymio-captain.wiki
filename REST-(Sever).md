@@ -1,6 +1,6 @@
 The URL for the project are prefixed with
 
-    http[s]//api.thymio.tk/v1
+    http[s]://api.thymio.tk/v1
 
 The following endpoints are used
 
@@ -12,7 +12,7 @@ The body of the request is the JSON encoded program.
 
 ### `get /associate/<ID>`
 
-Parameter: `robot: IpAddress``
+Parameter: `robot: IpAddress`
 
 ### `get /dissociate/<ID>`
 
