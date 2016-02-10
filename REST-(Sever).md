@@ -4,11 +4,11 @@ The URL for the project are prefixed with
 
 The following endpoints are used
 
-### `put /save/<ID>`
+### `put /program/<ID>`
 
 The body of the request is the JSON encoded program.
 
-### `get /load/<ID>`
+### `get /program/<ID>`
 
 The body of the answer is the JSON encoded program.
 
