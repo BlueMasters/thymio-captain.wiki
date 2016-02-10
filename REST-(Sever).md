@@ -4,8 +4,6 @@ The URL for the project are prefixed with
 
 The following endpoints are used
 
-### `get /start/<ID>`
-
 ### `put /save/<ID>`
 
 The body of the request is the JSON encoded program.
@@ -32,6 +30,3 @@ Send the `stop`command to the associated robot. Returns an error if the robot is
 
 Upload the code to the associated robot. Returns an error if the robot is not associated.
 
-## Alias
-
-The URL `http[s]://thymio.tk/start/<ID>` and `http[s]://www.thymio.tk/start/<ID>` are redirected to `http[s]://api.thymio.tk/start/<ID>`.
