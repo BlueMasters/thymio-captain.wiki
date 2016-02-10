@@ -8,6 +8,10 @@ The following endpoints are used
 
 The body of the request is the JSON encoded program.
 
+### `get /load/<ID>`
+
+The body of the answer is the JSON encoded program.
+
 ### `get /associate/<ID>`
 
 Parameter: `robot: IpAddress`
