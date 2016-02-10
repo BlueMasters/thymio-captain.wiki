@@ -12,14 +12,16 @@ The body of the request is the JSON encoded program.
 
 The body of the answer is the JSON encoded program.
 
-### `get /associate/<ID>`
+### `put /robot/<ID>`
 
 Parameter: `robot: IpAddress`
 
+Associates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
-### `get /dissociate/<ID>`
+### `del /robot/<ID>`
 
+Dissociates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
 ### `get /run/<ID>`
