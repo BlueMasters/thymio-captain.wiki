@@ -7,20 +7,20 @@ Here is a simple example:
 	{  
 	   "Code":[  
 	      {  
-		 "action":"MoveForward",
-		 "param":"20cm"
+	         "action":"MoveForward",
+	         "param":"20cm"
 	      },
 	      {  
-		 "action":"Turn",
-		 "param":"Right45"
+	         "action":"Turn",
+	         "param":"Right45"
 	      },
 	      {  
-		 "action":"MoveForward",
-		 "param":"UntilBlackFloor"
+	         "action":"MoveForward",
+	         "param":"UntilBlackFloor"
 	      },
 	      {  
-		 "action":"FollowLine",
-		 "param":"UntilWall"
+	         "action":"FollowLine",
+	         "param":"UntilWall"
 	      }
 	   ]
 	}
