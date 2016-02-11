@@ -16,7 +16,7 @@ Here is a simple example:
 	      },
 	      {  
 	         "Action":"MoveForward",
-	         "param":"UntilBlackFloor"
+	         "Param":"UntilBlackFloor"
 	      },
 	      {  
 	         "Action":"FollowLine",
