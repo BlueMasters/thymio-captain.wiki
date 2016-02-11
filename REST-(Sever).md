@@ -4,6 +4,10 @@ The URL for the project are prefixed with
 
 The following endpoints are used
 
+### `get /isadmin>`
+
+Checks if a connection is from an admin
+
 ### `get /session/<ID>`
 
 Returns the status of a session
