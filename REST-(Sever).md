@@ -4,35 +4,58 @@ The URL for the project are prefixed with
 
 The following endpoints are used
 
-### `put /program/<ID>`
+### `get /session/<ID>`
+
+Returns the status of a session
+ 
+### `put /session/<ID>/program`
 
 The body of the request is the JSON encoded program.
 
-### `get /program/<ID>`
+### `get /session/<ID>/program`
 
 The body of the answer is the JSON encoded program.
 
-### `put /robot/<ID>`
-
-Parameter: `robot: IpAddress`
+### `put /session/<ID>/robot/<IP>` (admin)
 
 Associates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
-### `del /robot/<ID>`
+### `del /session/<ID>/robot/<IP>` (admin)
 
 Dissociates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
-### `get /run/<ID>`
+### `get /session/<ID>/run`
 
 Send the `run`command to the associated robot. Returns an error if the robot is not associated.
 
-### `get /stop/<ID>`
+### `get /session/<ID>/stop`
 
 Send the `stop`command to the associated robot. Returns an error if the robot is not associated.
 
-### `get /upload/<ID>`
+### `get /session/<ID>/upload`
 
 Upload the code to the associated robot. Returns an error if the robot is not associated.
 
+### `get /associations` (admin)
+
+Returns a list of associations
+
+### `get /robot/<IP>` (admin)
+
+Returns the status of a robot
+
+### `put /robot/<IP>` (admin)
+
+Add or update a robot
+
+Arguments: Name (optional)
+
+### `del /robot/<IP>` (admin)
+
+Delete the robot
+
+### `get /robots` (admin)
+
+Returns the list of all known robots
