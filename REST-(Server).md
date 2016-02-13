@@ -8,43 +8,39 @@ The following endpoints are used
 
 Checks if a connection is from an admin
 
-### `get /session/<ID>`
+### `get /card/<ID>`
 
 Returns the status of a session
  
-### `put /session/<ID>/program`
+### `put /card/<ID>/program`
 
 The body of the request is the JSON encoded program.
 
-### `get /session/<ID>/program`
+### `get /card/<ID>/program`
 
 The body of the answer is the JSON encoded program.
 
-### `put /session/<ID>/robot/<IP>` (admin)
+### `put /card/<ID>/robot/<IP>` (admin)
 
 Associates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
-### `del /session/<ID>/robot/<IP>` (admin)
+### `del /card/<ID>/robot/<IP>` (admin)
 
 Dissociates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
-### `get /session/<ID>/run`
+### `get /card/<ID>/run`
 
 Send the `run`command to the associated robot. Returns an error if the robot is not associated.
 
-### `get /session/<ID>/stop`
+### `get /card/<ID>/stop`
 
 Send the `stop`command to the associated robot. Returns an error if the robot is not associated.
 
-### `get /session/<ID>/upload`
+### `get /card/<ID>/upload`
 
 Upload the code to the associated robot. Returns an error if the robot is not associated.
-
-### `get /associations` (admin)
-
-Returns a list of associations
 
 ### `get /robot/<IP>` (admin)
 
@@ -62,4 +58,4 @@ Delete the robot
 
 ### `get /robots` (admin)
 
-Returns the list of all known robots
+Returns the list of all known robots with the associated card
