@@ -8,38 +8,42 @@ The following endpoints are used
 
 Returns information based on the cookie.
 
+Example:
+
     {
-        "cardid": "<CardId>",
-        "isadmin": true/false
+      "cardId": "<MY-CARD-ID>"
+      "isAdmin": false
     }
 
 ### `GET /card/<ID>`
 
-Returns the card's data based on this CardId
+Returns the information of the card with the id `cardId`
+
+Example:
 
     {
-        "cardid": "<CardId>",
-        "program": "CgwNDg=="
+      "cardId": "<MY-CARD-ID>"
+      "program": "SGVsbG8K"
     }
 
 ### `PUT /card/<ID>`
 
-Set the content of the cars.
+Set the content of the card.
 
 Payload:
+
     {
-        "program": "CgwNDg=="
+        "program": "Q291Y291Cg=="
     }
 
+### `PUT /robot/<NAME>/card/<ID>` (admin)
 
-### `PUT /robot/<URL>/card/<ID>` (admin)
-
-Associates the robot with the session.
+Associates the robot with the card.
 This command requires a valid "admin" cookie in the headers's request.
 
 Payload: empty
 
-### `DELETE /robot/<URL>/card` (admin)
+### `DELETE /robot/<NAME>/card` (admin)
 
 Dissociates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
@@ -56,21 +60,21 @@ Send the `stop`command to the associated robot. Returns an error if the robot is
 
 Upload the code to the associated robot. Returns an error if the robot is not associated.
 
-### `GET /robot/<URL>` (admin)
+### `GET /robot/<NAME>` (admin)
 
 Returns the status of a robot
 
-### `PUT /robot/<URL>` (admin)
+### `PUT /robot/<NAME>` (admin)
 
 Add or update a robot
 
 Payload:
 
     {
-        "name": "RobotName"
+        "url": "https://my-secure-robot:8080/prod"
     }
 
-### `DELETE /robot/<IP>` (admin)
+### `DELETE /robot/<NAME>` (admin)
 
 Delete the robot
 
@@ -80,13 +84,13 @@ Returns the list of all known robots with the associated card
 
     [
         {
-            "url":"192.168.1.1",
-            "Name":"red",
-            "cardid":""
+            "name":"red",
+            "url":"https://my-secure-robot:8080/prod",
+            "cardId":""
         },
         {
-            "url":"192.168.1.2",
             "name":"blue",
-            "cardid":"very-long-card-id"
+            "url":"http://my-robot:8090/devel",
+            "cardId":"very-long-card-id"
         }
     ]
