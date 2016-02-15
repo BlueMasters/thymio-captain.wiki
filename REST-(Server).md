@@ -4,58 +4,89 @@ The URL for the project are prefixed with
 
 The following endpoints are used
 
-### `get /info`
+### `GET /info`
 
-Checks if a connection is from an admin
+Returns information based on the cookie.
 
-### `get /card/<ID>`
+    {
+        "cardid": "<CardId>",
+        "isadmin": true/false
+    }
 
-Returns the status of a session
- 
-### `put /card/<ID>/program`
+### `GET /card/<ID>`
 
-The body of the request is the JSON encoded program.
+Returns the card's data based on this CardId
 
-### `get /card/<ID>/program`
+    {
+        "cardid": "<CardId>",
+        "program": "CgwNDg=="
+    }
 
-The body of the answer is the JSON encoded program.
+### `PUT /card/<ID>`
 
-### `put /card/<ID>/robot/<IP>` (admin)
+Set the content of the cars.
+
+Payload:
+    {
+        "program": "CgwNDg=="
+    }
+
+
+### `PUT /robot/<URL>/card/<ID>` (admin)
 
 Associates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
-### `del /card/<ID>/robot/<IP>` (admin)
+Payload: empty
+
+### `DELETE /robot/<URL>/card` (admin)
 
 Dissociates the robot with the session.
 This command requires a valid "admin" cookie in the headers's request.
 
-### `get /card/<ID>/run`
+### `GET /card/<ID>/run`
 
 Send the `run`command to the associated robot. Returns an error if the robot is not associated.
 
-### `get /card/<ID>/stop`
+### `GET /card/<ID>/stop`
 
 Send the `stop`command to the associated robot. Returns an error if the robot is not associated.
 
-### `get /card/<ID>/upload`
+### `GET /card/<ID>/upload`
 
 Upload the code to the associated robot. Returns an error if the robot is not associated.
 
-### `get /robot/<IP>` (admin)
+### `GET /robot/<URL>` (admin)
 
 Returns the status of a robot
 
-### `put /robot/<IP>` (admin)
+### `PUT /robot/<URL>` (admin)
 
 Add or update a robot
 
-Arguments: Name (optional)
+Payload:
 
-### `del /robot/<IP>` (admin)
+    {
+        "name": "RobotName"
+    }
+
+### `DELETE /robot/<IP>` (admin)
 
 Delete the robot
 
-### `get /robots` (admin)
+### `GET /robots` (admin)
 
 Returns the list of all known robots with the associated card
+
+    [
+        {
+            "url":"192.168.1.1",
+            "Name":"red",
+            "cardid":""
+        },
+        {
+            "url":"192.168.1.2",
+            "name":"blue",
+            "cardid":"very-long-card-id"
+        }
+    ]
