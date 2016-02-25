@@ -62,7 +62,8 @@ Example:
 
     {
       "cardId": "<VERY-LONG-CARD-ID>",
-      "program": "SGVsbG8K"
+      "program": "SGVsbG8K",
+      "notes": "My first program"
     }
     
 The program is encoded using base64 and will be passed "as-is" to the robot.
@@ -74,7 +75,8 @@ Set the content of the card.
 The payload of the card just contains the program encoded in base64:
 
     {
-        "program": "Q291Y291Cg=="
+        "program": "Q291Y291Cg==",
+        "notes": "My greatest program"
     }
 
 ## Robots management methods
